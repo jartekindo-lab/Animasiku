@@ -1,0 +1,6 @@
+{
+  "name": "KisaFrame",
+  "description": "Studio pembuat video cerita anak otomatis bergaya CharAI dan Remotion dengan karakter 3D animasi, skrip koreografi, dan narasi suara Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
